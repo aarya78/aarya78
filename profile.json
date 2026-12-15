@@ -1,0 +1,75 @@
+{
+  "username": "aarya78",
+  "name": "Aarya Pandey",
+  "accent": "#d7ff3c",
+  "roles": [
+    "MERN stack developer",
+    "UI/UX",
+    "AI-assisted development"
+  ],
+  "chips": [
+    "@aarya78",
+    "clean UI, scalable web apps"
+  ],
+  "headlines": [
+    "Crafting clean UI & scalable web apps.",
+    "I turn ideas into smooth digital experiences.",
+    "MERN stack, UI/UX, AI-assisted development."
+  ],
+  "about": "I craft clean UI and scalable web apps with the MERN stack. My repos include a Vite and Tailwind portfolio, a café site and a library management app.",
+  "now": "building clean, fast web experiences.",
+  "links": [
+    {
+      "kind": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/aarya-pandey-4b0b28407",
+      "url": "https://www.linkedin.com/in/aarya-pandey-4b0b28407"
+    },
+    {
+      "kind": "website",
+      "label": "Website",
+      "handle": "portfolio-aarya-eta.vercel.app",
+      "url": "https://portfolio-aarya-eta.vercel.app/"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "handle": "@aarya78",
+      "url": "https://github.com/aarya78"
+    }
+  ],
+  "work_subtitle": "things I built",
+  "projects": [
+    {
+      "repo": "Portfolio",
+      "description": "Vite + Tailwind portfolio with glassmorphism UI and smooth animations.",
+      "language": "TypeScript",
+      "language_color": "#3178c6"
+    },
+    {
+      "repo": "Cafe-Nexus",
+      "description": "Responsive café website with a dynamic menu, built on JSON Server.",
+      "language": "JavaScript",
+      "language_color": "#f1e05a"
+    },
+    {
+      "repo": "Library-Management-System",
+      "description": "Library web app to browse, add, update and delete books in real time.",
+      "language": "HTML",
+      "language_color": "#e34c22"
+    }
+  ],
+  "tools": [
+    "js",
+    "ts",
+    "react",
+    "nodejs",
+    "mongodb",
+    "postgres",
+    "docker",
+    "aws",
+    "kubernetes",
+    "git",
+    "figma"
+  ]
+}
